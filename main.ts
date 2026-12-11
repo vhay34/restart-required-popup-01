@@ -1,9 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Locked entry (94 chars): patch paradox — the patch fixes a data-loss bug
-// by causing data loss itself.
+// Locked entry (162 chars): deadpan corporate-OS voice overrides
+// "Do Not Disturb" mid-pitch and takes the next slide itself.
 const entry =
-  "Restarting to patch a rare bug that discards open work—by discarding your finished tax return.";
+  "Restart required to install updates: we saw \"Do Not Disturb\" is on while 12 executives watch your Q4 pitch—restarting in 10 seconds so we can take the next slide.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
