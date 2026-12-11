@@ -6,7 +6,7 @@
 
 A one-line program that writes a brutally honest 'Restart Required to Install Updates' popup line to /output/entry.txt. The popup notices "Do Not Disturb" is on, counts the 12 executives watching the Q4 pitch, restarts in 10 seconds anyway, and offers to take the next slide itself — deadpan corporate-OS voice interrupting live work at its worst moment.
 
-## Run it
+## Run it locally
 
 ```sh
 node main.ts

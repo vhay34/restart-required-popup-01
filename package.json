@@ -1,1 +1,1 @@
-{"type": "module"}
+{"description":"Writes one brutally honest Restart Required popup line to /output/entry.txt","name":"restart-required-popup-01","private":true,"type":"module"}
